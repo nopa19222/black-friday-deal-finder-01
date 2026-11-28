@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bargain Lantern — Black Friday &amp; Cyber Monday Deal Finder</title>
+<meta name="description" content="36 real Black Friday and Cyber Monday deals, each price-checked on 28 Nov 2026 at a named store, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <div class="brand">
+      <span class="lantern" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="34" height="34" role="img" aria-label="Lantern">
+          <path d="M13 2h6v3h-6z" fill="#f5b942"/>
+          <path d="M11 5h10l2 4v2H9V9z" fill="#f5b942"/>
+          <path d="M11 13h10v12l-2 3H13l-2-3z" fill="#ffd97a"/>
+          <rect x="14" y="17" width="4" height="7" rx="2" fill="#b3541e"/>
+          <path d="M9 28h14v2H9z" fill="#f5b942"/>
+        </svg>
+      </span>
+      <div>
+        <h1>Bargain Lantern</h1>
+        <p class="tagline">Black Friday &amp; Cyber Monday deal finder</p>
+      </div>
+    </div>
+    <p class="checked-line">Every price checked <strong>28 Nov 2026</strong> at the store named on the deal. No invented prices, no filler.</p>
+  </div>
+</header>
+
+<main>
+  <section class="stats" id="stats" aria-label="Deal summary"></section>
+
+  <section class="controls" aria-label="Search and filters">
+    <label class="search-box">
+      <span class="visually-hidden">Search deals</span>
+      <input type="search" id="search" placeholder="Search a product or a store…" autocomplete="off">
+    </label>
+    <div class="chips" id="category-chips" role="group" aria-label="Filter by category"></div>
+    <div class="selects">
+      <label>Store
+        <select id="store-filter"></select>
+      </label>
+      <label>Min. discount
+        <select id="discount-filter">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="30">30% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="discount">Biggest discount</option>
+          <option value="saving">Biggest saving ($)</option>
+          <option value="price-asc">Lowest price</option>
+          <option value="price-desc">Highest price</option>
+          <option value="name">Name A–Z</option>
+        </select>
+      </label>
+    </div>
+  </section>
+
+  <section class="top-picks" aria-label="Top picks today">
+    <h2>Top picks today</h2>
+    <p class="section-note">The three strongest verdicts in the list — a record low and two 67%-off deals.</p>
+    <div class="pick-row" id="top-picks"></div>
+  </section>
+
+  <p class="result-count" id="result-count" aria-live="polite"></p>
+  <section class="grid" id="deal-grid" aria-label="Deals"></section>
+  <p class="empty" id="empty-state" hidden>No deals match those filters. Try clearing the search or lowering the discount.</p>
+
+  <section class="how" aria-label="How prices were checked">
+    <h2>How these prices were checked</h2>
+    <p>On 28 November 2026 I read each deal’s price in a deals source that names the store — Benzinga via TradingView, Tom’s Guide, Popular Science, The Bargain Boy, NerdSnack, ComicBook.com, 9to5Toys and Pete Matheson — and recorded the sale price, the list price that source quoted, and the source itself on the deal. The discount on every card is computed from those two prices, so the maths always adds up.</p>
+    <p>Each deal carries a verdict. <strong>New low</strong> means a source calls it a record or all-time low. <strong>Strong deal</strong> means 40% or more off a real list price. <strong>Good price</strong> means 20–39% off. <strong>Routine sale</strong> means under 20% off — a real cut, but a small one, and the card says so plainly. Where the same product is cheaper or the same price at another store I found, the card shows that too, with its own source.</p>
+    <p>Prices change fast during Black Friday weekend. A deal that has sold out or moved since the check will show its new price at the store — check the store page before you buy. Bargain Lantern is not affiliated with any store.</p>
+    <h3>Sources used</h3>
+    <ul class="source-list" id="source-list"></ul>
+  </section>
+</main>
+
+<footer>
+  <p>Bargain Lantern — an independent deal finder. Prices checked 28 Nov 2026. Black Friday was 27 Nov 2026; Cyber Monday is 30 Nov 2026.</p>
+</footer>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
